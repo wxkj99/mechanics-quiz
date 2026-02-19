@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lagrange 力学 · 四大力学默写卷</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="nav-back" href="../index.html">← 返回目录</a>
+<h1>第 1 章：Lagrange 力学</h1>
+
+<h2>1.1 基本概念</h2>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">系统的 Lagrangian 定义为 \(L =\) <input class="blank" style="min-width:120px">。对广义坐标 \(q_i\)，Euler-Lagrange 方程为：</span>
+  </div>
+  <div style="margin:0.5rem 0"><input class="blank" style="min-width:320px"></div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    \(L = T - V\)；Euler-Lagrange 方程：
+    \[\frac{d}{dt}\frac{\partial L}{\partial \dot{q}_i} - \frac{\partial L}{\partial q_i} = 0\]
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">若 \(L\) 不显含广义坐标 \(q_i\)（即 \(q_i\) 为循环坐标），则对应的守恒量是 <input class="blank" style="min-width:180px">，其值为 <input class="blank" style="min-width:120px">。</span>
+  </div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    广义动量 \(p_i = \dfrac{\partial L}{\partial \dot{q}_i}\) 守恒。
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">若 \(L\) 不显含时间 \(t\)，则守恒的能量函数（Jacobi 积分）为 \(h =\) <input class="blank" style="min-width:280px">，当 \(T\) 是 \(\dot{q}_i\) 的二次齐次函数时，\(h =\) <input class="blank" style="min-width:80px">。</span>
+  </div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    \[h = \sum_i \dot{q}_i \frac{\partial L}{\partial \dot{q}_i} - L\]
+    当 \(T\) 是 \(\dot{q}_i\) 的二次齐次函数时，\(h = T + V = E\)。
+  </div>
+</div>
+
+<h2>1.2 单摆与球面摆</h2>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">长为 \(l\) 的单摆，以摆角 \(\theta\) 为广义坐标，Lagrangian 为 \(L =\) <input class="blank" style="min-width:240px">，运动方程为 <input class="blank" style="min-width:200px">，小角近似下振动频率 \(\omega_0 =\) <input class="blank" style="min-width:80px">。</span>
+  </div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    \[L = \tfrac{1}{2}ml^2\dot\theta^2 + mgl\cos\theta\]
+    运动方程：\(\ddot\theta + \dfrac{g}{l}\sin\theta = 0\)；小角近似：\(\omega_0 = \sqrt{g/l}\)。
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-short">简答</span>
+    <span class="q-text">质量为 \(m\) 的粒子被约束在半径为 \(R\) 的固定球面上，受重力 \(g\)。以球坐标 \((\theta,\phi)\) 为广义坐标（\(\theta\) 为极角）：<br>
+    (a) 写出 Lagrangian；<br>
+    (b) 指出两个守恒量及其物理意义；<br>
+    (c) 若粒子在 \(\theta = \theta_0\) 的水平圆上匀速运动，求角速度 \(\omega\)。</span>
+  </div>
+  <textarea class="write-area tall" placeholder="在此作答..."></textarea>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    (a) \(L = \tfrac{1}{2}mR^2(\dot\theta^2 + \sin^2\!\theta\,\dot\phi^2) + mgR\cos\theta\)<br><br>
+    (b) \(\phi\) 为循环坐标，\(p_\phi = mR^2\sin^2\!\theta\,\dot\phi = M_z\) 守恒（角动量 \(z\) 分量）；\(L\) 不显含 \(t\)，能量 \(E = \tfrac{1}{2}mR^2(\dot\theta^2+\sin^2\!\theta\,\dot\phi^2) - mgR\cos\theta\) 守恒。<br><br>
+    (c) 水平圆：\(\dot\theta=0,\ddot\theta=0\)，由 \(\theta\) 的 E-L 方程：
+    \[mR^2\ddot\theta = mR^2\sin\theta\cos\theta\,\dot\phi^2 - mgR\sin\theta = 0\]
+    \[\Rightarrow \omega = \dot\phi = \sqrt{\frac{g}{R\cos\theta_0}}\]
+  </div>
+</div>
+
+<h2>1.3 约束与广义力</h2>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">圆柱面上的滑动：质量 \(m\) 的粒子在半径 \(R\) 的竖直圆柱外表面滑动（无摩擦），从顶部静止释放。用极角 \(\theta\)（从顶部量起）描述运动，能量守恒给出 \(\dot\theta^2 =\) <input class="blank" style="min-width:160px">，法向方程给出法向力 \(N =\) <input class="blank" style="min-width:200px">，粒子脱离圆柱面的条件 \(N=0\) 对应 \(\cos\theta =\) <input class="blank" style="min-width:60px">。</span>
+  </div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    能量守恒（从顶部静止）：\(\tfrac{1}{2}mR^2\dot\theta^2 = mgR(1-\cos\theta)\)，故 \(\dot\theta^2 = \dfrac{2g(1-\cos\theta)}{R}\)。<br><br>
+    法向（向心）方程：\(mg\cos\theta - N = mR\dot\theta^2\)，故
+    \[N = mg\cos\theta - 2mg(1-\cos\theta) = mg(3\cos\theta - 2)\]
+    \(N=0\) 时 \(\cos\theta = 2/3\)。
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-short">简答</span>
+    <span class="q-text">质量为 \(m\) 的圆盘（半径 \(r\)，转动惯量 \(I = \tfrac{1}{2}mr^2\)）在斜面（倾角 \(\alpha\)）上无滑动地滚动。以质心位移 \(x\) 为广义坐标：<br>
+    (a) 写出 Lagrangian（利用无滑动约束消去转角）；<br>
+    (b) 求质心加速度 \(\ddot x\)；<br>
+    (c) 与无摩擦滑动相比，加速度减小了多少？</span>
+  </div>
+  <textarea class="write-area tall" placeholder="在此作答..."></textarea>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    (a) 无滑动约束：\(\dot\phi = \dot x/r\)，故
+    \[T = \tfrac{1}{2}m\dot x^2 + \tfrac{1}{2}I\dot\phi^2 = \tfrac{1}{2}m\dot x^2 + \tfrac{1}{4}mr^2\cdot\frac{\dot x^2}{r^2} = \tfrac{3}{4}m\dot x^2\]
+    \[L = \tfrac{3}{4}m\dot x^2 - (-mgx\sin\alpha) = \tfrac{3}{4}m\dot x^2 + mgx\sin\alpha\]
+    (b) E-L 方程：\(\tfrac{3}{2}m\ddot x = mg\sin\alpha\)，故 \(\ddot x = \dfrac{2g\sin\alpha}{3}\)。<br><br>
+    (c) 纯滑动加速度为 \(g\sin\alpha\)，滚动时减小为其 \(2/3\)。
+  </div>
+</div>
+
+<h2>1.4 中心力场</h2>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">质量 \(m\) 在中心力场 \(V(r)\) 中运动，以 \((r,\phi)\) 为广义坐标，Lagrangian 为 \(L =\) <input class="blank" style="min-width:260px">。守恒的角动量为 \(l =\) <input class="blank" style="min-width:120px">，有效势为 \(V_\text{eff}(r) =\) <input class="blank" style="min-width:200px">。</span>
+  </div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    \[L = \tfrac{1}{2}m(\dot r^2 + r^2\dot\phi^2) - V(r)\]
+    \[l = mr^2\dot\phi \quad(\text{守恒})\]
+    \[V_\text{eff}(r) = V(r) + \frac{l^2}{2mr^2}\]
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="q-type type-fill">填空</span>
+    <span class="q-text">开普勒问题 \(V(r) = -\alpha/r\)，轨道方程（Binet 方程的解）为 \(r(\phi) =\) <input class="blank" style="min-width:200px">，其中半通径 \(p =\) <input class="blank" style="min-width:100px">，离心率 \(e =\) <input class="blank" style="min-width:160px">。束缚轨道（\(E&lt;0\)）对应 <input class="blank" style="min-width:60px"> 形轨道。</span>
+  </div>
+  <button class="answer-btn">显示答案</button>
+  <div class="answer">
+    \[r(\phi) = \frac{p}{1 + e\cos\phi}, \quad p = \frac{l^2}{m\alpha}, \quad e = \sqrt{1 + \frac{2El^2}{m\alpha^2}}\]
+    \(E < 0\) 时 \(0 \le e < 1\)，轨道为椭圆。
+  </div>
+</div>
+
+
+<script src="quiz.js"></script>
+</body>
+</html>

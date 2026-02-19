@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"D:/math/Mechanics/outline.md\":*)",
+      "Bash(python3:*)",
+      "Bash(/c/Users/13565/AppData/Local/Microsoft/WindowsApps/python3:*)",
+      "Bash(node --version:*)",
+      "Bash(git -C \"D:/math/Mechanics\" remote -v)",
+      "Bash(git -C \"D:/math/Mechanics\" status)",
+      "Bash(git -C \"D:/math/Mechanics\" init)",
+      "Bash(git -C \"D:/math/Mechanics\" remote add origin https://github.com/wxkj99/mechanics-quiz.git)",
+      "Bash(powershell -Command \":*)",
+      "Bash(powershell -Command \"$ws = New-Object -ComObject WScript.Shell; $s = $ws.CreateShortcut\\(''D:\\\\math\\\\Mechanics\\\\deploy_mechanics.lnk''\\); $s.TargetPath = ''D:\\\\blog\\\\deploy_mechanics.bat''; $s.Save\\(\\)\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(git -C \"D:/math/Mechanics\" add .)",
+      "Bash(git -C \"D:/math/Mechanics\" commit -m \"initial commit\")",
+      "Bash(git -C \"D:/math/Mechanics\" branch -M main)",
+      "Bash(git -C \"D:/math/Mechanics\" push -u origin main)"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大力学默写卷</title>
+<link rel="stylesheet" href="sections/style.css">
+<style>
+.chapter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.chapter-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.2rem; text-decoration: none; color: var(--text); transition: border-color 0.15s; }
+.chapter-card:hover { border-color: var(--accent); }
+.chapter-card .num { font-size: 0.75rem; color: var(--muted); }
+.chapter-card .title { font-size: 1rem; color: var(--accent); margin-top: 0.2rem; }
+.chapter-card .desc { font-size: 0.82rem; color: var(--muted); margin-top: 0.3rem; }
+.subject { font-size: 0.85rem; color: var(--yellow); margin: 2rem 0 0.5rem; border-left: 3px solid var(--yellow); padding-left: 0.7rem; }
+</style>
+</head>
+<body>
+<h1>四大力学默写卷</h1>
+<p style="color:var(--muted);margin-top:0.3rem">物理学资格考试复习 · 点击章节开始练习</p>
+
+<div class="subject">理论力学</div>
+<div class="chapter-grid">
+  <a class="chapter-card" href="sections/01_lagrangian.html">
+    <div class="num">第 1 章</div>
+    <div class="title">Lagrange 力学</div>
+    <div class="desc">E-L 方程、守恒量、约束、中心力场</div>
+  </a>
+  <a class="chapter-card" href="sections/02_hamiltonian.html">
+    <div class="num">第 2 章</div>
+    <div class="title">Hamilton 力学</div>
+    <div class="desc">正则方程、Poisson 括号、正则变换、H-J 方程、电磁场中的粒子</div>
+  </a>
+  <a class="chapter-card" href="sections/03_classical_scenarios.html">
+    <div class="num">第 3 章</div>
+    <div class="title">经典力学场景</div>
+    <div class="desc">滚动、刚体、开普勒、Coriolis 效应、转动圆环</div>
+  </a>
+</div>
+
+<div class="subject">电动力学</div>
+<div class="chapter-grid">
+  <a class="chapter-card" href="sections/04_maxwell.html">
+    <div class="num">第 4 章</div>
+    <div class="title">Maxwell 方程与静场</div>
+    <div class="desc">方程组、边界条件、静电、静磁、Poynting 定理</div>
+  </a>
+  <a class="chapter-card" href="sections/05_laplace.html">
+    <div class="num">第 5 章</div>
+    <div class="title">Laplace 方程求解</div>
+    <div class="desc">分离变量、Legendre 展开、镜像法、多极展开</div>
+  </a>
+</div>
+
+<div class="subject">量子力学</div>
+<div class="chapter-grid">
+  <a class="chapter-card" href="sections/06_qm_basics.html">
+    <div class="num">第 6 章</div>
+    <div class="title">量子力学基础与一维问题</div>
+    <div class="desc">Schrödinger 方程、不确定性原理、势阱、谐振子、隧穿</div>
+  </a>
+  <a class="chapter-card" href="sections/07_qm_advanced.html">
+    <div class="num">第 7 章</div>
+    <div class="title">角动量、氢原子与近似方法</div>
+    <div class="desc">角动量算符、氢原子能级、自旋、微扰论</div>
+  </a>
+</div>
+
+<div class="subject">统计力学</div>
+<div class="chapter-grid">
+  <a class="chapter-card" href="sections/08_ensemble.html">
+    <div class="num">第 8 章</div>
+    <div class="title">系综与配分函数</div>
+    <div class="desc">三大系综、理想气体、能量均分、顺磁体、量子谐振子</div>
+  </a>
+  <a class="chapter-card" href="sections/09_quantum_stat.html">
+    <div class="num">第 9 章</div>
+    <div class="title">量子统计与相变</div>
+    <div class="desc">FD/BE 分布、Fermi 气体、BEC、Ising 平均场</div>
+  </a>
+</div>
+
+<script src="sections/quiz.js"></script>
+</body>
+</html>
